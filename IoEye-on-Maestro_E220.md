@@ -37,7 +37,7 @@
    If this is the second time onwards, then run the following commands   
               
    **cd ioeye-maestro-e220**         
-   ** git pull**
+   **git pull**
 
 2. On the base-machine (linux/windows), run the following command
 
