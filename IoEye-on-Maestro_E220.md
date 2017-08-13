@@ -1,13 +1,14 @@
 ## Prerequisites
 
-   A raspberry-pi-unit, with an appropriate linux-based OS installed.   
-   Raspbian (https://www.raspberrypi.org/downloads/raspbian/) is the de-facto choice of OS.
+* A maestro-e220-unit, with [this](https://github.com/ioEYE/ioeye-maestro-e220/blob/master/maestro-e220-v220RC10-G-13042017.bin) image flashed.   
+* The maestro-e220-unit must be pingable and sshable over 192.168.1.1.   
+
 
 ## Provisioning Details
 
 * **Provisioning-Id** 
  
-  MAC-Address of interface **eth0** in small-letters, as displayed by running the command **ifconfig** on the raspberry-pi-unit.
+  MAC-Address of interface **eth0.2** in small-letters, as displayed by running the command **ifconfig** on the maestro-e220-unit.
 
 * **Provisioning-Activation-Key**
 
