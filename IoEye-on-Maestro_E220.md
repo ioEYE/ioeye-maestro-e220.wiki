@@ -2,7 +2,8 @@
 
 * A maestro-e220-unit, with [this](https://github.com/ioEYE/ioeye-maestro-e220/blob/master/maestro-e220-v220RC10-G-13042017.bin) image flashed.   
 * The maestro-e220-unit must be pingable and sshable over 192.168.1.1.   
-  Following are two possibilities 
+  Following are two possibilities     
+    
   * If the maestro-e220-unit is connected with a linux-machine, then all tools are already available on the linux-machine.   
   * If the maestro-e220 unit is connected with a windows-machine, then kindly install git-for-windows on the windows-machine, to provide all tools like **ssh** etc.   
 
