@@ -5,7 +5,10 @@
   Following are two possibilities     
     
   * If the maestro-e220-unit is connected with a linux-machine, then all tools are already available on the linux-machine.   
-  * If the maestro-e220 unit is connected with a windows-machine, then kindly install git-for-windows on the windows-machine, to provide all tools like **ssh** etc.   
+  * If the maestro-e220 unit is connected with a windows-machine, then kindly install git-for-windows on the windows-machine, to provide all tools like **ssh** etc.  
+* From now on, we work on the linux-machine/windows-machine.    
+  Whenever we want to visit the maestro-e220-unit, we run the following on the linux-machine/windows-machine
+  * ssh root@192.168.1.1 
 
 
 ## Provisioning Details
