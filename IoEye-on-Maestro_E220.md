@@ -41,13 +41,13 @@
    This command would display the latest binary to be installed.      
    At the time of writing this, the file name is **ioeye_maestro-e220_11.9.0_11.9.0**
 
-3. On the base-machine (linux/windows), finally, run the following commands ::
+   So, run the following command ::
 
    **sh rc10-setup.sh ioeye_maestro-e220_11.9.0_11.9.0**       
 
-4. Once step 3. completes, reboot the maestro-e220-unit.
+3. Once step 2. completes, reboot the maestro-e220-unit.
 
-5. Upon reboot, run
+4. Upon reboot, run
 
    **tail -f /home/sensegrow/instamsg.log**   
 
