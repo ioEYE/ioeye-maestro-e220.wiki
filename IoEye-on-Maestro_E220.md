@@ -24,23 +24,30 @@
 
 ## Installing the binary on maestro-e220-unit
 
-1. Run the following commands
+1. On the base-machine (linux/windows), run the following command if doing for first time
  
-   **sudo apt-get update**      
-   **sudo apt-get -y install git**       
-   **git clone git@github.com:ioEYE/ioeye-raspberrypi.git**        
-   **cd ioeye-raspberrypi**         
-   **ls -lrth ioeye_pi_***
+   **git clone git@github.com:ioEYE/ioeye-maestro-e220.git**   
+   **cd ioeye-maestro-e220**     
 
-   The last command would display the latest binary to be installed.      
-   At the time of writing this, the file name is **ioeye_pi_11.9.0_11.9.0**
+   If this is the second time onwards, then run the following commands   
+              
+   **cd ioeye-maestro-e220**         
+   ** git pull**
 
-2. Finally, run the following commands ::
+2. On the base-machine (linux/windows), run the following command
 
-   **sh setup.sh ioeye_pi_11.9.0_11.9.0**       
-   **sudo reboot**
+   **ls -lrth ioeye_maestro-e220_***
 
-3. Upon reboot, run
+   This command would display the latest binary to be installed.      
+   At the time of writing this, the file name is **ioeye_maestro-e220_11.9.0_11.9.0**
+
+3. On the base-machine (linux/windows), finally, run the following commands ::
+
+   **sh rc10-setup.sh ioeye_maestro-e220_11.9.0_11.9.0**       
+
+4. Once step 3. completes, reboot the maestro-e220-unit.
+
+5. Upon reboot, run
 
    **tail -f /home/sensegrow/instamsg.log**   
 
@@ -107,6 +114,3 @@ field should be set to **10** (decimal equivalent of 0A).
 
 
    Do **Restart Client**
-
-
-
