@@ -9,7 +9,7 @@
 * From now on, we work on the linux-machine/windows-machine.     
   
   Whenever we want to visit the maestro-e220-unit, we run the following on the linux-machine/windows-machine
-  * **ssh root@192.168.1.1**
+  **ssh root@192.168.1.1**
 
 
 ## Provisioning Details
