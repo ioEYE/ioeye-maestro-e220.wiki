@@ -1,0 +1,1 @@
+### From the linux/window machine, open a browser, type 192.168.1.1
