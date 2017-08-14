@@ -16,7 +16,7 @@
                                           
   **ssh root@192.168.1.1**    
  
-  If prompted for permission to use the key, type **yes**.
+  If prompted for permission to use the key, type **yes**
 
 
 ## Provisioning Details
