@@ -1,4 +1,4 @@
-1. Download appropriate version from [here](https://git-for-windows.github.io/)
+1. Download appropriate version from [here](https://git-for-windows.github.io/).
 
 2. Install, as per the following screens ::
 
