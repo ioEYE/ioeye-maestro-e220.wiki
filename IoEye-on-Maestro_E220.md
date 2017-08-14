@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* A maestro-e220-unit, with [this](https://github.com/ioEYE/ioeye-maestro-e220/blob/master/maestro-e220-v220RC10-G-13042017.bin) image flashed.   
+* A maestro-e220-unit, with [this](https://github.com/ioEYE/ioeye-maestro-e220/blob/master/maestro-e220-v220RC10-G-13042017.bin?raw=true) image flashed.   
   For details on the flashing-mechanism on maestro-e220, please consult [here](https://github.com/ioEYE/ioeye-maestro-e220/wiki/Flashing-Image-on-Maestro_E220).    
 
 * The maestro-e220-unit must be sshable over 192.168.1.1 from the linux/windows machine.    
