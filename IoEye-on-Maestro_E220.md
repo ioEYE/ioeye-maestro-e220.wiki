@@ -6,11 +6,11 @@
 * The maestro-e220-unit must be sshable over 192.168.1.1 from the linux/windows machine.    
   
   If you are using linux to communicate with maestro-e220    
-  * Add the ssh-key on maestro-e220, as per steps here.
+  * Add the ssh-key on maestro-e220, as per steps [here](https://github.com/ioEYE/ioeye-maestro-e220/wiki/Adding-SSH-Key-on-Maestro-E220).
 
   If you are using windows to communicate with maestro-e220
   * Install git-for-windows, as per the steps here.
-  * Add the ssh-key on maestro-e220, as per steps here.
+  * Add the ssh-key on maestro-e220, as per steps [here](https://github.com/ioEYE/ioeye-maestro-e220/wiki/Adding-SSH-Key-on-Maestro-E220).
   
 * From now on, we work on the linux-machine/windows-machine.     
   
