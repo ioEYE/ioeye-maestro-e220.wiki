@@ -3,11 +3,15 @@
 * A maestro-e220-unit, with [this](https://github.com/ioEYE/ioeye-maestro-e220/blob/master/maestro-e220-v220RC10-G-13042017.bin) image flashed.   
   For details on the flashing-mechanism on maestro-e220, please consult [here](https://github.com/ioEYE/ioeye-maestro-e220/wiki/Flashing-Image-on-Maestro_E220).    
 
-* The maestro-e220-unit must be pingable and sshable over 192.168.1.1.   
-  Following are two possibilities     
-    
-  * If the maestro-e220-unit is connected with a linux-machine, then all tools are already available on the linux-machine.   
-  * If the maestro-e220 unit is connected with a windows-machine, then kindly install git-for-windows on the windows-machine, to provide all tools like **ssh** etc.  
+* The maestro-e220-unit must be sshable over 192.168.1.1 from the linux/windows machine.    
+  
+  If you are using linux to communicate with maestro-e220    
+  * Add the ssh-key on maestro-e220, as per steps here.
+
+  If you are using windows to communicate with maestro-e220
+  * Install git-for-windows, as per the steps here.
+  * Add the ssh-key on maestro-e220, as per steps here.
+  
 * From now on, we work on the linux-machine/windows-machine.     
   
   Whenever we want to visit the maestro-e220-unit, we run the following on the linux-machine/windows-machine   
