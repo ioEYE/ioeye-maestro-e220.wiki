@@ -1,12 +1,21 @@
-1. Fire a terminal-window, and enter the following command
+1. Fire a terminal-window on linux/windows machine, and enter the following command
 
    **ssh-keygen -t rsa**
 
    Keep pressing enter, **without typing anything else**
 
-2. Open another terminal-window, and open the following file 
+2. Open another terminal-window on linux/windows machine, and open the following file 
 
-   **.ssh/id_rsa.pub** (linux)
+   **.ssh/id_rsa.pub** (linux)      
    **.ssh\id_rsa.pub** (windows)
 
-3. Copy the entire content, and paste 
+3. Copy the entire content.
+
+4. Fire a browser on windows/linux machine, type 192.168.1.1, and enter the credentials.
+
+![](http://1dac1f67f0a67d31684d-120081c32843f34e0c4b9f3479c2a667.r87.cf2.rackcdn.com/fi-1.png)
+
+5. Click on **System -> Administration** tab.
+
+   ![](http://1dac1f67f0a67d31684d-120081c32843f34e0c4b9f3479c2a667.r87.cf2.rackcdn.com/ssh-1.png)
+
