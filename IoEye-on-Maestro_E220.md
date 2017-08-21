@@ -9,7 +9,7 @@
   * Add the ssh-key on maestro-e220, as per steps [here](https://github.com/ioEYE/ioeye-maestro-e220/wiki/Adding-SSH-Key-on-Maestro-E220).
 
   If you are using windows to communicate with maestro-e220 ::
-  * Install git-for-windows, as per the steps [here](https://github.com/ioEYE/ioeye-maestro-e220/wiki/Installing-Git-For-Windows-on-Windows).
+  * Install git-for-windows, as per the steps [here](https://github.com/ioEYE/ioeye-docs/wiki/Installing-Git-For-Windows-on-Windows).
   * Add the ssh-key on maestro-e220, as per steps [here](https://github.com/ioEYE/ioeye-maestro-e220/wiki/Adding-SSH-Key-on-Maestro-E220).
   
 * ssh once on the maestro-e220-unit, by running the following command on the linux/window machine      
