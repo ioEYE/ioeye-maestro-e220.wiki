@@ -1,4 +1,6 @@
-1. Fire a terminal-window on linux/windows machine, and enter the following command
+1. Fire a terminal-window on linux/windows machine and check if **.ssh/id_rsa.pub** (on linux) or **.ssh\id_rsa.pub** (on windows) file exists. If it exists, proceed directly to step 2.    
+  
+   If the file does not exist, enter the following command
 
    **ssh-keygen -t rsa**
 
