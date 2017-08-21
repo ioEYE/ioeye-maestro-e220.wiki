@@ -37,6 +37,8 @@
 
 1. On the base-machine (linux/windows), run the following command if doing for _**first time**_
  
+   _Note that, if a permission-denied error is obtained while git cloning, add the system ssh-key on github, as per [this](https://github.com/ioEYE/ioeye-docs/wiki/Adding-SSH-Key-on-Github)_, and then retry the **git clone** command.
+
    **git clone git@github.com:ioEYE/ioeye-maestro-e220.git**   
    **cd ioeye-maestro-e220**     
 
