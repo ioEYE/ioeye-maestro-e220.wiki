@@ -35,12 +35,12 @@
 
 ## Installing the binary on maestro-e220-unit
 
-1. On the base-machine (linux/windows), run the following command if doing for first time
+1. On the base-machine (linux/windows), run the following command if doing for _**first time**_
  
    **git clone git@github.com:ioEYE/ioeye-maestro-e220.git**   
    **cd ioeye-maestro-e220**     
 
-   If this is the second time onwards, then run the following commands   
+   If this is the _**second time**_ onwards, then run the following commands   
               
    **cd ioeye-maestro-e220**         
    **git pull**
