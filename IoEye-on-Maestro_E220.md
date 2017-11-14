@@ -60,7 +60,7 @@
 
 3. Once step 2. completes, run the following commands 
 
-   **ssh -o 'StrictHostKeyChecking no' root@192.168.1.1**
+   **ssh -o 'StrictHostKeyChecking no' root@192.168.1.1**              
    **reboot**
 
 4. Upon reboot of the device, run the following commands
