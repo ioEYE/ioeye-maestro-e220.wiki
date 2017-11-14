@@ -58,10 +58,14 @@
 
    **sh rc10-setup.sh ioeye_maestro-e220_11.9.0_11.9.0**       
 
-3. Once step 2. completes, reboot the maestro-e220-unit.
+3. Once step 2. completes, run the following commands 
 
-4. Upon reboot, run
+   **ssh -o 'StrictHostKeyChecking no' root@192.168.1.1**
+   **reboot**
 
+4. Upon reboot of the device, run the following commands
+
+   **ssh -o 'StrictHostKeyChecking no' root@192.168.1.1**
    **tail -f /home/sensegrow/instamsg.log**   
 
    Running logs should be seen by the use of tail command.
