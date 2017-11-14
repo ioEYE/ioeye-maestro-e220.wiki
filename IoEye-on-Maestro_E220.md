@@ -14,7 +14,7 @@
   
 * ssh once on the maestro-e220-unit, by running the following command on the linux/window machine      
                                           
-  **ssh root@192.168.1.1**    
+  **ssh -o 'StrictHostKeyChecking no' root@192.168.1.1**    
  
   If prompted for permission to use the key, type **yes**
 
