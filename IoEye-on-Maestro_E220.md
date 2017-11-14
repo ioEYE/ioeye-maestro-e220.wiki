@@ -65,7 +65,7 @@
 
 4. Upon reboot of the device, run the following commands
 
-   **ssh -o 'StrictHostKeyChecking no' root@192.168.1.1**
+   **ssh -o 'StrictHostKeyChecking no' root@192.168.1.1**     
    **tail -f /home/sensegrow/instamsg.log**   
 
    Running logs should be seen by the use of tail command.
