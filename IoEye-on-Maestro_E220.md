@@ -12,10 +12,10 @@
   * Install git-for-windows, as per the steps [here](https://github.com/ioEYE/ioeye-docs/wiki/Installing-Git-For-Windows-on-Windows).
   * Add the ssh-key on maestro-e220, as per steps [here](https://github.com/ioEYE/ioeye-maestro-e220/wiki/Adding-SSH-Key-on-Maestro-E220).
 
-  * Open the following file  
+* Open the following file  
 
-    .ssh/known_hosts (linux)
-    .ssh\known_hosts (windows)   
+  **.ssh/known_hosts (linux)**     
+  **.ssh\known_hosts (windows)**   
 
     and empty the file. Save the file.
 
